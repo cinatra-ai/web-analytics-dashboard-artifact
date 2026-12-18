@@ -86,8 +86,7 @@
     "**/integrations-registry.json",
     "scripts/sync-docs.mjs",
     "scripts/docs-contract-gate.mjs",
-    "scripts/lib/docs-contract-rules.mjs",
-    "extension-kind-gate.mjs"
+    "scripts/lib/docs-contract-rules.mjs"
   ],
   "highRiskManifestRules": [
     {
